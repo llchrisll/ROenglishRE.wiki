@@ -11,17 +11,13 @@ Please visit the Wiki for instructions regarding the usage of this project and w
 
 Note: This project should be considered as educational purposes only, any commercial or illegal use by people or group aren't author's responsibilities.
 
-## Wiki Content
-* Project Guide (How to use this Project)
-* Client Compatibility
-* Multi-ItemInfo
-* Contribution
-
 ## My Setup
-* Basic Clients: 2015-10-29aRagexe, 2018-06-20eRagexeRE, 2020-04-01bRagexe, 2020-09-02bRagexeRE
+* Basic Clients: 2015-10-29aRagexe, 2018-06-20eRagexeRE, 2020-04-01bRagexe, 2020-09-02bRagexeRE, 2022-04-06 Ragexe
 * rAthena Emulator
 * Windows 10 Pro
 * kRO Official Client
 * jRO Official Client (item & sprite files)
 * iRO Official Client (item & sprite files)
 * twRO Official Client (item & sprite files)
+* phRO Official Client (item & sprite files)
+* bRO Official Client (item & sprite files)
