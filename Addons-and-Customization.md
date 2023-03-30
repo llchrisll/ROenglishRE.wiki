@@ -20,20 +20,24 @@ Installation:
 3. Apply the patches via WARP or NEMO, see below for instructions.
 4. Test it and report any issues you might experience.
 
-#### Tested Files:
-* Mob/NPC/Pets
-* Headgear
-* Quests
-* Weapon
+<details>
+<summary>List of un/-tested files</summary>
 
-#### Files which I'm not gonna test:
-* DrawItemonAura
-* Random Options
-* Shadow Table
-* TB_Layer_Priority
-* Title Table
-* HatEffectInfo
-* LapineBoxes
+* Tested Files
+  * Mob/NPC/Pets
+  * Headgear
+  * Quests
+  * Weapon
+
+* Files which I'm not gonna test:
+  * DrawItemonAura
+  * Random Options
+  * Shadow Table
+  * TB_Layer_Priority
+  * Title Table
+  * HatEffectInfo
+  * LapineBoxes
+</details>
 
 ## WARP
 ![image](https://user-images.githubusercontent.com/5730576/193293868-d7aa82f9-8c98-4591-9734-25a418115829.png)<br/>
@@ -43,7 +47,7 @@ In this file you can decide which the paths should be applied and which not:<br/
 ![image](https://user-images.githubusercontent.com/5730576/193295193-272ccc66-e9dd-4d0f-a935-5e5fc31a1cb7.png)<br/>
 ### Swap
 This is to replace the original kRO functions with my customized version located in the `cls` folder.
-As they contain some heavy edits, which prevents also makes overwriting the original functions unneeded.
+As they contain some heavy edits, which prevents overwriting the original functions.
 
 ### LoadAfter
 This is to load the files in the `cls` folder additionally to the original files.
@@ -51,30 +55,39 @@ This is to load the files in the `cls` folder additionally to the original files
 ### Connected Files(Important for Un/Commenting)
 If you want to disable certain entries, put an `#` in front of it.<br/>
 Below you can find a list, which files are connected with each other to prevent any errors.
-#### HatEffect
+<details>
+<summary>List</Summary>
+
+* HatEffect
     HatEffectInfo\HatEffectInfo: cls\hateffectinfo
-#### Headgear
+
+* Headgear
     DataInfo\accName_F: cls\accname_f
     DataInfo\accName: cls\accname
     DataInfo\AccessoryId: cls\accessoryid
     DataInfo\TB_Layer_Priority: cls\tb_layer_priority
-#### NPC/Mob/Pet
+
+* NPC/Mob/Pet
     DataInfo\jobName_F: cls\jobname_f
     DataInfo\jobName: cls\jobname
     DataInfo\NPCIdentity: cls\npcidentity
     DataInfo\PetInfo: cls\petinfo
     DataInfo\ShadowTable_F: cls\shadowtable_f
     DataInfo\ShadowTable: cls\shadowtable
+
 #### Quest Info
     DataInfo\QuestInfo_f: cls\questinfo_f
     (Actual files for your entries have to be placed in the `System` folder)
+
 #### Random Options
     DataInfo\AddRandomOption_F: cls\addrandomoption_f
     DataInfo\EnumVAR: cls\enumvar
     DataInfo\AddRandomOptionNameTable: cls\randomoption
+
 #### Lapine Boxes
     datainfo\LapineDdukDDakBox: cls\lapineddukddakbox
     datainfo\LapineUpgradeBox: cls\lapineupgradebox
+
 #### Navigation
     Navigation\Navi_Map_kr: cls\navi_map
     Navigation\Navi_Npc_kr: cls\navi_npc
@@ -84,24 +97,32 @@ Below you can find a list, which files are connected with each other to prevent 
     Navigation\Navi_NpcDistance_kr: cls\navi_npcdistance
     Navigation\navi_picknpc_kr: cls\navi_picknpc
     Navigation\Navi_Scroll_kr: cls\navi_scroll
+
 #### Robes (Costume Garments)
     DataInfo\SpriteRobeName_F: cls\spriterobename_f
     DataInfo\SpriteRobeId: cls\spriterobeid
     DataInfo\SpriteRobeName: cls\spriterobename
     transparentItem\transparentItem: cls\transparentitem
     transparentItem\transparentItem_f: cls\transparentitem_f
+
 #### Weapons
     DataInfo\WeaponTable: cls\weapontable
     DataInfo\WeaponTable_F: cls\weapontable_f
+
 #### Signboard
     SignBoardList_F: cls\signboardlist_f
     SignBoardList: cls\signboardlist
+
 #### World Map
     worldviewdata\worldviewdata_Language: cls\worldviewdata_language
     worldviewdata\worldviewdata_list: cls\worldviewdata_list
     worldviewdata\worldviewdata_table: cls\worldviewdata_table
+
 #### Titles
     DataInfo\TitleTable: cls\titletable
+
+</details>
+
 ## NEMO
 4144 still has to code a different logic to make the Custom Navigation and World Map Support work, but everything else works so far:<br/>
 Just apply the patches you want and it should work!<br/>
