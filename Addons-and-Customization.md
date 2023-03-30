@@ -1,4 +1,4 @@
-Here I will explain what the [Addons](https://github.com/llchrisll/ROenglishRE/tree/master/Addons) folder contains and how it works:
+Here I will explain what the [Addons](https://github.com/llchrisll/ROenglishRE/tree/master/Addons) folder contains and how it works:  
 In most cases the original files only have to be overwritten, if not explained otherwise.
 
 # [jRO Enchants Display](https://github.com/llchrisll/ROenglishRE/tree/master/Addons/jRO%20Enchants%20Display)
@@ -10,7 +10,7 @@ In case you don't know what I mean with `Enchantment Prefixes`:
 
 # [Custom Lua Support](https://github.com/llchrisll/ROenglishRE/tree/master/Addons/Custom%20Lua%20Support)
 **Important Note:**
-Be aware that mose of these files are only tested for lua errors and functionality regarding the original files.
+Be aware that mose of these files are only tested for lua errors and functionality regarding the original files.  
 In case you encounter errors, please use the discord for reporting it and PM me with your custom stuff so I can test them efficiently since I'm too lazy to search for stuff like that.
 <br/><br/>**_Before using any of these files be sure to make a backup of your original clients. You have been warned!_**
 
