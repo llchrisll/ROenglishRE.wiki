@@ -8,4 +8,16 @@ I could write it myself, but that would be dumb (except the author doesn't give 
 So until I have found good guides, this will be a placeholder.
 
 
-# WIP
+# Custom Items
+> Basic Setup
+## Headgears
+  ### Costume Headgears
+## Weapons
+## Garments (Robes)
+## Hat Effect
+
+# Custom NPC/Mob/Pet
+> Basic Setup
+## NPC
+## Mob
+## Pet
