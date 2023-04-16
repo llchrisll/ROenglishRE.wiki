@@ -9,15 +9,17 @@ In case you don't know what I mean with `Enchantment Prefixes`:
 - jRO on the other hand, added Prefixes for them to show like `<Fighting Spirit7>` for ID 4822 in the Equipment Name, just like Cards.
 
 # [Custom Lua Support](https://github.com/llchrisll/ROenglishRE/tree/master/Addons/Custom%20Lua%20Support)
+The Custom Lua Support (or CLS) was created to assist you further in adding your custom entries to seperate files, split from the original files, so it's easier to update the translation files. It's similar to the Multi-Iteminfo Support, but on a bigger scale.
+
 **Important Note:**
 Be aware that mose of these files are only tested for lua errors and functionality regarding the original files.  
 In case you encounter errors, please use the discord for reporting it and PM me with your custom stuff so I can test them efficiently since I'm too lazy to search for stuff like that.
-<br/><br/>**_Before using any of these files be sure to make a backup of your original clients. You have been warned!_**
+<br/><br/>**_Before using any of these files be sure to make a backup of your original clients/files. You have been warned!_**
 
 Installation:
-1. Copy & Paste the `Custom Lua Files/Client/data` and `Custom Lua Files/Client/System` folders in your own folder and insert the custom entries/values from the current files into the new ones in `data/luafiles514/lua files/cls` folder, the same way as you did before.<br /> The Custom Quest Files (`System/OngoingQuests_CLS.lub` and `System/RecommendedQuests_CLS.lub`can't be placed in the GRF again, so they need be put in `System` folder again.
+1. Copy & Paste the `Custom Lua Files/Client/data` and `Custom Lua Files/Client/System` folders in your own folder and insert the custom entries/values from the current files into the new ones in `data/luafiles514/lua files/cls` folder, the same way as you did before.<br /> The Custom Quest Files (`System/OngoingQuests_CLS.lub` and `System/RecommendedQuests_CLS.lub`can't be placed in the GRF, so they need be put in `System` folder again.
 2. Afterwards you add the `data/luafiles514/lua files/cls` folder in your GRF and your are done.
-3. Apply the patches via WARP or NEMO, see below for instructions.
+3. Apply the patches via WARP or NEMO; See below for details.
 4. Test it and report any issues you might experience.
 
 <details>
@@ -44,6 +46,7 @@ Installation:
 The patch will open an input window, where that config file is located and you can open it in your text editor as well.<br/>
 ![image](https://user-images.githubusercontent.com/5730576/193293939-e1fcb799-acd5-41f8-a7a1-7d38a3870d44.png)<br/><br/>
 In this file you can decide which the paths should be applied and which not:<br/>
+If you want to disable certain entries, put an `#` in front of them.<br/>
 ![image](https://user-images.githubusercontent.com/5730576/193295193-272ccc66-e9dd-4d0f-a935-5e5fc31a1cb7.png)<br/>
 * Swap  
 This is to replace the original kRO functions with my customized version located in the `cls` folder.  
@@ -52,11 +55,9 @@ As they contain some heavy edits, which prevents overwriting the original functi
 * LoadAfter  
 This is to load the files in the `cls` folder additionally to the original files.
 
-* Connected Files(Important for Un/Commenting)  
-If you want to disable certain entries, put an `#` in front of it.<br/>
 Below you can find a list, which files are connected with each other to prevent any errors.
 <details>
-<summary>List</Summary>
+<summary>Connected Files</Summary>
 
 * HatEffect
   ```
