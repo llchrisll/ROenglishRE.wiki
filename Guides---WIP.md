@@ -33,7 +33,6 @@ Note: I will use `c_hateffect` and `HAT_EF_c_hateffect` as example
         isAdjustSizeWhenShrinkState = true
     },```
 #### Explanation:
-```
 resourceFileName: path to the data/texture/effect folder ||(effect name/effect_name.str)||
 IsIgnoreRiding: true makes the hateffect not to adjust to your mount
 isRenderBeforeCharacter: true makes the effect appear over the character
