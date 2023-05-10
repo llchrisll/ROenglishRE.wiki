@@ -7,14 +7,67 @@ I could write it myself, but that would be dumb (except the author doesn't give 
 
 So until I have found good guides, this will be a placeholder.
 
-
 # Custom Items
 > Basic Setup
 ## Headgears
   ### Costume Headgears
 ## Weapons
 ## Garments (Robes)
+[Original by  Froost](https://rathena.org/board/topic/128738-guide-robewings-installation-guide-2021/#comment-398328)
+***
+Step 1
+You need add your item in the System/itemInfo.lub via:
+> - itemInfo_EN.lua for the translation project
+> - any multi-iteminfo file
+
+Step 2
+Next, you need the files for your Robe.
+> Note: I will use `Angel_Wing` as example.
+
+> inventory= data\texture\À¯ÀúÀÎÅÍÆäÀÌ½º\item\
+> collection = data\texture\À¯ÀúÀÎÅÍÆäÀÌ½º\collection\
+> drag/drop = data\sprite\¾ÆÀÌÅÛ\
+> robe(Male) = data\sprite\·Îºê\Angel_Wing\³²\
+> robe (Female) = data\sprite\·Îºê\Angel_Wing\¿©\
+
+Note: The Client requires for each class and per gender 2 files (.spr/.act), but since that might take a while to do and rename, you can use a generator like this, [Garment Generator](https://rathena.org/board/files/file/3585-saders-garment-files-generator/), and generate the required files for all classes (*I haven’t tested it yet*)
+
+But let’s test only with 1 class to test, I’ll use `Novice` (Male), the sprite name for that is: ÃÊº¸ÀÚ_³²
+* Textures
+  * Collection folder =  `data\texture\À¯ÀúÀÎÅÍÆäÀÌ½º\collection\`
+  * Inventory folder = `data\texture\À¯ÀúÀÎÅÍÆäÀÌ½º\item\`
+
+* Sprites
+  * drag/drop = data\sprite\¾ÆÀÌÅÛ\
+  * robe(male) = data\sprite\·Îºê\Angel_Wing\³²\
+  * robe (Female) = data\sprite\·Îºê\Angel_Wing\¿©\
+> Note: You can copy&paste the male sprites into the female folder and rename them like mentioned above.
+
+3. Lua Files  
+Afterwards we need to add some entries in the `spriterobename.lub` and `spriterobeid.lub`:
+
+* SpriteRobeID  
+Add `ROBE_Angel_Wing = 84` at the end and a `,` after the last entry before yours.
+* SpriteRobeName  
+  * Go to the end of the table `RobeNameTable` and `RobeNameTable_Eng`, add `[SPRITE_ROBE_IDs.ROBE_Angel_Wing ] = "Angel_Wing"` at the end amd a `,` after the last entry before yours.
+  * At the end of `RobeTopLayer` add `SPRITE_ROBE_IDs.ROBE_Angel_Wing` (remember the `,`)
+
+* TransparentItem  
+If the Wing appears on the ALT+Q but does not appear on the character itself,  you need to make an additional edit in the transparentItem/transparentItem.lub.  
+It's an extra file that controls the transparency of the item, this file’s default for non-existent ids is 0 (transparent)
+so you just open it and add at the end:  
+`{ 84, 255, 255, 0 },`  
+84 = is ID
+
+### Convert Custom Wings (Headgears) to Robes
+[Original by madtoyz](https://rathena.org/board/topic/72734-guide-custom-wings-at-robe-place/#comment-148019)
+***
+Converting your custom Wings, which can be headgears is fairly simple:  
+Take the guide above in consideration, but instead of extra files for robes, you take the headgears files from `¾Ç¼¼»ç¸®\³²` and `¾Ç¼¼»ç¸®\¿©` as base and insert them the same way as above in the `·Îºê` folder.
+
 ## Hat Effect
+[Original by khyle650](https://rathena.org/board/topic/132752-guide-add-new-hateffect-aura-style/#comment-412723)
+***
 Note: I will use `c_hateffect` and `HAT_EF_c_hateffect` as example
 > 1. Open `data/texture/effect` folder
 > 2. Move your files in a seperate folder in there
@@ -31,8 +84,9 @@ Note: I will use `c_hateffect` and `HAT_EF_c_hateffect` as example
         `isIgnoreRiding = false,`  
         `isAdjustPositionWhenShrinkState = true,`  
         `isAdjustSizeWhenShrinkState = true`  
-    `},`
-#### Explanation:
+    `},`  
+
+_**Explanation**_  
 resourceFileName: path to the data/texture/effect folder `(effect name/effect_name.str)`  
 IsIgnoreRiding: true makes the hateffect not to adjust to your mount  
 isRenderBeforeCharacter: true makes the effect appear over the character  
@@ -41,11 +95,75 @@ hatEffectPosX: X Position (left and right) of the hattect
 isAdjustPositionWhenShrinkState: put always true  
 isAdjustSizeWhenShrinkState: put always true  
 
-***
-
-[Original by khyle650](https://rathena.org/board/topic/132752-guide-add-new-hateffect-aura-style/#comment-412723)
 # Custom NPC/Mob/Pet
 > Basic Setup
 ## NPC
 ## Mob
 ## Pet
+
+# Disable Doram Race
+[Original by Secret](https://rathena.org/board/topic/117041-tutorial-how-to-disable-creation-of-summoner-characters/#comment-351888)
+***
+Note: Depending on the langtype and Ragexe type (Ragexe.exe or RagexeRE.exe), it will require you to edit different files.
+Also it depends on if you have the NEMO/WARP patch `Always load korea ExternalSettings lua file` available or not, if not see <link to langtype>.
+But I will go by the default of `langtype 0` and `Ragexe.exe`:
+
+> 1. Open the `data/luafiles514/lua files/service_korea/externalsettings_kr.lub `.
+> 2. Find and edit the following line: `MakeableRace = { Doram = true }`
+> 3. Change it to `Doram = false`
+> 4. Save and close the file.
+
+# Maps with Navigation/World Map Support 
+[Original by Shinsei](https://rathena.org/board/topic/122544-guide-fresh-all-in-one-guide-to-implementing-maps-with-worldmap/#comment-372759)
+***
+1. data\mappostable.txt
+  * At the top of the file you should see #@ (probably 12@), change that to 13@ (That is the array size of the mappostable)
+  *   Scroll down to the bottom of the file and add the the map you want to add (as well as its coordinates on the map where it should appear) in the following format [index]#[mapname].rsw#x¹#y¹#x²#y²#
+     - x¹, y¹, x², y² stand for the start and end coordinates of the map box which gets drawn on the world map.
+   * Navigate to data\luafiles514\lua files\worldviewdata\
+     * Find files `worldviewdata_table.lub` as well as `worldviewdata_language.lub` (if your files are inside a GRF, extract them). 
+       - Open your `worldviewdata_language.lub` and add the following line: `MSI_###_[MAPNAME] = "Map Display Name",` (if you’re adding it at the end of the array, don’t forget to remove the comma, as it’s the last element of the array.
+       - Now open your `worldviewdata_table.lub` and add the following line: {###, "[mapname].rsw", x¹, y¹, x², y², WORLD_MSGID.MSI_###_[MAPNAME],}
+
+> IMPORTANT
+> The ### number at the start of this array appears to be corresponding to a general “block” location on the map. e.g.: If you’re adding a map somewhere in the Payon area, you would want this number to be “111”, however if you’re adding it in the area of Rachel, you’d want the number to be “105”. – In short, whenever you’re adding maps, always take a look at the numbers of the maps close to your new map, use those numbers.
+> If your map doesnt appear on the worldmap, this is more than often the culprit behind it!
+
+2. Go to data\luafiles514\lua files\datainfo\  (Optional)
+This is where you will be adding the kafra teleporting service animations.
+
+ * Open the file `kaframovemapservicelist.lub` and add Kafra teleport service information to your map as well as KafraMinimapPos  I am not certain what the parameters in this array do, if anyone has any idea, please let me know :blush:
+
+3. Navigation
+> Note: Remember to make a backup of it before you start working on it.
+ * Open the navigation folder and add your custom map to the `navi_map_krpri.lub`.
+ To do that, open up the file, scroll all the way down the list and add your map in the following format: { "[mapname]", "Display name", ID, xSize, ySize }
+
+If you don't have any files, you can use the `navigenerator.bat` included in the server folder which is generator if you build/compile it via your `rAthena.sln` and automatically generate them based on the NPC's and Maps which are available for you.
+
+> Important
+> * The "Display name" is going to be name displayed over your map
+> * There are 3 values for the IDs (I am not 100% certain about what they are exactly, will need to research it more -  then I will update the information here)
+> - 5001 is used for standard maps, such as Towns, Fields, Dungeons.
+> - 5002 appears to be used for maps which have clone counterparts?
+> - 5003 is used for indoor maps
+> * xSize and ySize correspond to the values of gat.Width as well as gat.Height
+
+* Adding connections between neighbouring maps
+To do that, you want to open `navi_link.lub` and add connections to; as well as from the neighbouring maps in the following format:
+`{ "[yourmap]" , [index], 200, 99999, "[yourmapname]_[destmapname]_[index]", "", xCoord, yCoord, "payo2", destCoord_x, destCoord_y}, `
+e.g.:
+`{ "pay_arche", 14056, 200, 99999, "pay_arche_payon_706", "", 81, 17, "payon",  228, 327 },`
+`{ "payon", 15327, 200, 99999, "payon_pay_arche_1977", "", 228, 329, "pay_arche", 81, 22 },`
+
+4. Duplicate/Clone Maps
+Duplicating/cloning maps is very easy with the `data/resnametable.txt`, which is takes original files and redirects the client to them instead files for  your custom map which don't exist.
+ * This makes copy&paste of original files unnecessary. 
+
+> Layout  
+> Custom Mapname.gnd#Original Mapname.gnd#  
+> Custom Mapname.gat#Original Mapname.gat#  
+> Custom Mapname.rsw#Original Mapname.rsw#  
+> À¯ÀúÀÎÅÍÆäÀÌ½º\map\Custom Mapname#À¯ÀúÀÎÅÍÆäÀÌ½º\map\Original Mapname.bmp#  
+
+Remember to either use a Map Cache Editor or the `mapcache.bat` from rAthena.
