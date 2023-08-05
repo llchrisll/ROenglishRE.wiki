@@ -7,37 +7,46 @@ I also will give credits and link to the original source.
 I could write it myself, but that would be dumb (except the author doesn't give me permission...).
 ***
 # Custom Items
-> Basic Setup
+There are 2 ways to add your custom items:
+ 1. Multi-Item Info Support (I will call it MII)
+ 2. System/itemInfo.lua (if you use this project itemInfo_EN.lua)
+
+Both work in the same way, but in case of the MII your custom items are seperatedly loaded from the translation/original itemInfo file, which makes it easier to manage.
+
+##### Step 1 - Resource Files  
+Of course you need respective files for your custom items to work.  
+The basic setup contains 3 files, which is used for every other item as well.  
+But depending on the item type you want to add you require additional files to see the item correctly, which are descriped in the sections below.
+
+  * Drop/Drag Sprite
+   `data/sprite/¾ÆÀÌÅÛ/`  
+    Responsible to show a sprite if the item is being dropped or dragged, if you don't have one you'll get crashed.
+
+  * Texture Files
+   `data\texture\À¯ÀúÀÎÅÍÆäÀÌ½º`
+    1. inventory `\item\`
+       This file is reponsible to show an image of your item while it's equipped and in inventory.
+    2. collection `\collection\`
+       Shows an image when your open the item description.
 ## Headgears
   ### Costume Headgears
 ## Weapons
 ## Garments (Robes)
 [Original by  Froost](https://rathena.org/board/topic/128738-guide-robewings-installation-guide-2021/#comment-398328)
 ***
-Step 1 - ItemInfo Entry
-You need add your item in the System/itemInfo.lub via:
-> - itemInfo_EN.lua for the translation project
-> - any multi-iteminfo file
-
+Step 1 - ItemInfo Entry  
+See the first guide above
 Step 2 - Files
 Next, you need the files for your Robe.
 > Note: I will use `Angel_Wing` as example.
 
-> inventory= data\texture\À¯ÀúÀÎÅÍÆäÀÌ½º\item\
-> collection = data\texture\À¯ÀúÀÎÅÍÆäÀÌ½º\collection\
-> drag/drop = data\sprite\¾ÆÀÌÅÛ\
 > robe(Male) = data\sprite\·Îºê\Angel_Wing\³²\
 > robe (Female) = data\sprite\·Îºê\Angel_Wing\¿©\
 
 Note: The Client requires for each class and per gender 2 files (.spr/.act), but since that might take a while to do and rename, you can use a generator like this, [Garment Generator](https://rathena.org/board/files/file/3585-saders-garment-files-generator/), and generate the required files for all classes (*I haven’t tested it yet*)
 
 But let’s test only with 1 class to test, I’ll use `Novice` (Male), the sprite name for that is: ÃÊº¸ÀÚ_³²
-* Textures
-  * Collection folder =  `data\texture\À¯ÀúÀÎÅÍÆäÀÌ½º\collection\`
-  * Inventory folder = `data\texture\À¯ÀúÀÎÅÍÆäÀÌ½º\item\`
-
 * Sprites
-  * drag/drop = data\sprite\¾ÆÀÌÅÛ\
   * robe(male) = data\sprite\·Îºê\Angel_Wing\³²\
   * robe (Female) = data\sprite\·Îºê\Angel_Wing\¿©\
 > Note: You can copy&paste the male sprites into the female folder and rename them like mentioned above.
