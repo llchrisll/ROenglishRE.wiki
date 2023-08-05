@@ -17,12 +17,12 @@ I could write it myself, but that would be dumb (except the author doesn't give 
 ## Garments (Robes)
 [Original by  Froost](https://rathena.org/board/topic/128738-guide-robewings-installation-guide-2021/#comment-398328)
 ***
-Step 1
+Step 1 - ItemInfo Entry
 You need add your item in the System/itemInfo.lub via:
 > - itemInfo_EN.lua for the translation project
 > - any multi-iteminfo file
 
-Step 2
+Step 2 - Files
 Next, you need the files for your Robe.
 > Note: I will use `Angel_Wing` as example.
 
@@ -45,17 +45,17 @@ But let’s test only with 1 class to test, I’ll use `Novice` (Male), the spri
   * robe (Female) = data\sprite\·Îºê\Angel_Wing\¿©\
 > Note: You can copy&paste the male sprites into the female folder and rename them like mentioned above.
 
-3. Lua Files  
+Step 3 - Lua Files  
 Afterwards we need to add some entries in the `spriterobename.lub` and `spriterobeid.lub`:
 
 * SpriteRobeID  
 Add `ROBE_Angel_Wing = 84` at the end and a `,` after the last entry before yours.
 * SpriteRobeName  
-  * Go to the end of the table `RobeNameTable` and `RobeNameTable_Eng`, add `[SPRITE_ROBE_IDs.ROBE_Angel_Wing ] = "Angel_Wing"` at the end amd a `,` after the last entry before yours.
+  * Go to the end of the table `RobeNameTable` and `RobeNameTable_Eng`, add `[SPRITE_ROBE_IDs.ROBE_Angel_Wing ] = "Angel_Wing"` at the end and a `,` after the last entry before yours.
   * At the end of `RobeTopLayer` add `SPRITE_ROBE_IDs.ROBE_Angel_Wing` (remember the `,`)
 
 * TransparentItem  
-If the Wing appears on the ALT+Q but does not appear on the character itself,  you need to make an additional edit in the transparentItem/transparentItem.lub.  
+If the Wing appears on the ALT+Q but does not appear on the character itself,  you need to make an additional edit in the `transparentItem/transparentItem.lub`.  
 It's an extra file that controls the transparency of the item, this file’s default for non-existent ids is 0 (transparent)
 so you just open it and add at the end:  
 `{ 84, 255, 255, 0 },`  
