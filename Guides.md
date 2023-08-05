@@ -29,6 +29,32 @@ But depending on the item type you want to add you require additional files to s
     2. collection `\collection\`
        Shows an image when your open the item description.
 
+Step 2 - ItemInfo.lua  
+Once your files are in place, it's time to open your itemInfo file.  
+```
+	[<ID>] = {
+		unidentifiedDisplayName = "Unknown Item",
+		unidentifiedResourceName = "",
+		unidentifiedDescriptionName = { "" },
+		identifiedDisplayName = "Item",
+		identifiedResourceName = "",
+		identifiedDescriptionName = {
+			"Line 1",
+			"Line 2"
+		},
+		slotCount = 0,
+		ClassNum = 0,
+		costume = false
+	},
+```
+Explanation:  
+The only difference between the following is that it depends on if the item was "Identified" or not
+*  DisplayName = Display Name
+*  ResourceName = File Name
+*  DescriptionName = Description
+*  slotCount = Defines the visual aspect of card slots
+*  ClassNum = Defines the View ID for Headgears/Weapons and Costume Garments
+*  costume = true/false, defines if the item is a costume (showing in differently in certain tabs)
 
 ## Headgears
   ### Costume Headgears
