@@ -13,7 +13,7 @@ There are 2 ways to add your custom items:
 
 Both work in the same way, but in case of the MII your custom items are seperatedly loaded from the translation/original itemInfo file, which makes it easier to manage.
 
-##### Step 1 - Resource Files  
+Step 1 - Resource Files  
 Of course you need respective files for your custom items to work.  
 The basic setup contains 3 files, which is used for every other item as well.  
 But depending on the item type you want to add you require additional files to see the item correctly, which are descriped in the sections below.
