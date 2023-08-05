@@ -1,7 +1,4 @@
-> Disclaimer  
-> I don't take any credit for any of the copied guides.  
-
-Notice
+Note  
 This will be a guide collecting page, each Guide will be split via headlines.
 But since there is already most stuff covered by others on different platforms,
 I will copy & paste (+adjustments), with the author's permission, content of certain guides to lessen the work on stuff which is already exists.
@@ -170,3 +167,8 @@ Duplicating/cloning maps is very easy with the `data/resnametable.txt`, which is
 > À¯ÀúÀÎÅÍÆäÀÌ½º\map\Custom Mapname#À¯ÀúÀÎÅÍÆäÀÌ½º\map\Original Mapname.bmp#  
 
 Remember to either use a Map Cache Editor or the `mapcache.bat` from rAthena.
+
+
+***
+Disclaimer  
+I don't take any credit for any of the copied guides.  
