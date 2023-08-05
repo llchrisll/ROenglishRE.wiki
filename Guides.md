@@ -28,6 +28,8 @@ But depending on the item type you want to add you require additional files to s
        This file is reponsible to show an image of your item while it's equipped and in inventory.
     2. collection `\collection\`
        Shows an image when your open the item description.
+
+
 ## Headgears
   ### Costume Headgears
 ## Weapons
