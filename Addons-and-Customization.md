@@ -17,7 +17,7 @@ In case you encounter errors, please use the discord for reporting it and PM me 
 <br/><br/>**_Before using any of these files be sure to make a backup of your original clients/files. You have been warned!_**
 
 Installation:
-1. Copy & Paste the `Custom Lua Files/Client/data` and `Custom Lua Files/Client/System` folders in your own folder and insert the custom entries/values from the current files into the new ones in `data/luafiles514/lua files/cls` folder, the same way as you did before.<br /> The Custom Quest Files (`System/OngoingQuests_CLS.lub` and `System/RecommendedQuests_CLS.lub`can't be placed in the GRF, so they need be put in `System` folder again.
+1. Copy & Paste the `Custom Lua Files/data` and `Custom Lua Files/System` folders in your own folder and insert the custom entries/values from the current files into the new ones in `data/luafiles514/lua files/cls` folder, the same way as you did before. The Custom Quest Files (`System/OngoingQuests_CLS.lub` and `System/RecommendedQuests_CLS.lub`can't be placed in the GRF, so they need be put in `System` folder again.
 2. Afterwards you add the `data/luafiles514/lua files/cls` folder in your GRF and your are done.
 3. Apply the patches via WARP or NEMO; See below for details.
 4. Test it and report any issues you might experience.
@@ -30,13 +30,13 @@ Installation:
   * Headgear
   * Quests
   * Weapon
+  * Title Table (Required Modify [TITLE_MAX](https://github.com/rathena/rathena/blob/eadfa053f6db830e0e769b7241aab5b8df651c92/src/map/achievement.hpp#L69))
 
 * Files which I'm not gonna test:
   * DrawItemonAura
   * Random Options
   * Shadow Table
   * TB_Layer_Priority
-  * Title Table
   * HatEffectInfo
   * LapineBoxes
 </details>
