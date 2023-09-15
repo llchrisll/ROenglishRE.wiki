@@ -132,11 +132,22 @@ isAdjustPositionWhenShrinkState: put always true
 isAdjustSizeWhenShrinkState: put always true  
 
 # Custom NPC/Mob/Pet
-> Basic Setup
-## NPC
-## Mob
-## Pet
+* Lua Files
+   * datainfo/npcidentity.lub  
+   Holds the ID of the respective NPC/Mob/Pet
+   * datainfo/jobname.lub  
+   Holds the resource file name of the respective NPC/Mob/Pet  
+   * datainfo/jobidentity.lub  
+   Required for custom NPCs, like `npcidentity.lub`, it holds the ID.  
+   * datainfo/petinfo.lub  
+   Required for custom Pets, see below for a seperate explanation.  
 
+* Sprite Folders
+   * Mob/Pet: `sprite/¸ó½ºÅÍ/`  
+   * NPC: `sprite/npc/`  
+
+* PetInfo.lub  
+  > WIP
 # Disable Doram Race
 [Original by Secret](https://rathena.org/board/topic/117041-tutorial-how-to-disable-creation-of-summoner-characters/#comment-351888)
 ***
