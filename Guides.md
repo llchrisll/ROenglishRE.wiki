@@ -88,6 +88,7 @@ Adding a custom Weapon can be done with it's own animation files or without.
         Each class has it's own folder and requires 2 files (.act/.spr) of your custom weapon per gender.  
         While you can duplicate them and just rename it for a different class and gender, but the animations won't match the class' movement at all.  
         The file name depends on your `WeaponNameTable` entry above.  
+        See [Folder List](https://github.com/llchrisll/ROResourceCollection/blob/master/spritelist.md) for info.
 
 weapontable.lub - Explanation:
 ```
