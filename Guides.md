@@ -11,7 +11,7 @@ There are 2 ways to add your custom items:
  1. Multi-Item Info Support (I will call it MII)
  2. System/itemInfo.lua (if you use this project itemInfo_EN.lua)
 
-Both work in the same way, but in case of the MII your custom items are seperatedly loaded from the translation/original itemInfo file, which makes it easier to manage.
+Both work in the same way, but in case of the MII your custom items are seperately loaded from the translation/original itemInfo file, which makes it easier to manage.
 
 Step 1 - Resource Files  
 Of course you need respective files for your custom items to work.  
@@ -20,16 +20,16 @@ But depending on the item type you want to add you require additional files to s
 
   * Drop/Drag Sprite
    `data/sprite/¾ÆÀÌÅÛ/`  
-    Responsible to show a sprite if the item is being dropped or dragged, if you don't have one you'll get crashed.
+    Responsible to show a sprite if the item is being dropped or dragged, if you don't have one you mostly crash.
 
   * Texture Files
    `data\texture\À¯ÀúÀÎÅÍÆäÀÌ½º`
     1. inventory `\item\`
        This file is reponsible to show an image of your item while it's equipped and in inventory.
-    2. collection `\collection\`
+    2. item image`\collection\`
        Shows an image when your open the item description.
 
-Step 2 - ItemInfo.lua  
+Step 2 - ItemInfo.lub  
 Once your files are in place, it's time to open your itemInfo file.  
 ```
 	[<ID>] = {
@@ -48,7 +48,7 @@ Once your files are in place, it's time to open your itemInfo file.
 	},
 ```
 Explanation:  
-The only difference between the following is that it depends on if the item was "Identified" or not
+The only difference between the first three arguments is that it depends on if the item was "Identified" or not
 *  DisplayName = Display Name
 *  ResourceName = File Name
 *  DescriptionName = Description
@@ -57,29 +57,61 @@ The only difference between the following is that it depends on if the item was 
 *  costume = true/false, defines if the item is a costume (showing in differently in certain tabs)
 
 ## Headgears
-  ### Costume Headgears
+Adding custom headgears requires 4 additional files and 2 more lua files to adjust.  
+Headgear Sprite Files consist of `<gender>_<name>.act` and `<gender>_<name>.spr`, meaning 2 files per gender.
+ * Headgear Files  
+   There are 2 folders, which are for the gender.  
+     * `data\sprite\¾Ç¼¼»ç¸®\³²` (Male)
+     * `data\sprite\¾Ç¼¼»ç¸®\¿©` (Female)
+ * Lua Files
+   * `data\luafiles514\lua files\datainfo\accessoryid.lub`  
+      View ID(Item DB)/ClassNum(itemInfo.lub)  
+   * `data\luafiles514\lua files\datainfo\accname.lub`
+      File Name Entry, only consisting of `_<name>`, meaning the client will automatically add the gender at the front.
+
+### Costume Headgears
+Adding Costume Headgears is no different from regular heagears, you just change the `Location` node (YML) in the item database on your server and change the `costume = false` to `costume = true` in the `itemInfo.lub`, tho the lua part is optional.
+
 ## Weapons
+Adding a custom Weapon can be done with it's own animation files or without.  
+ * With Custom Animation Files
+   1. Open the `data\luafiles514\lua files\datainfo\weapontable.lub` (See explanation below)  
+      Note: Add your entries always after the last entry and to add a `,` after the previous one.
+   2. `Weapon_IDs` > `WEAPONTYPE_CustomWeapon = 103`
+   3. `WeaponNameTable` >  `[Weapon_IDs.WEAPONTYPE_CustomWeapon] = "_customweapon"`
+   4. `Expansion_Weapon_IDs` > `[Weapon_IDs.WEAPONTYPE_CustomWeapon] = Weapon_IDs.WEAPONTYPE_*`  
+       Assign a weapon type based on the `Weapon_IDs` table but only up to `WEAPONTYPE_SWORD_AXE = 30` are valid
+   5. `BowTypeList` > `Weapon_IDs.WEAPONTYPE_CustomWeapon`
+       This is only used for bows obviously.
+   6. Sprite Files
+      * `data\sprite\ÀÎ°£Á·` = Main Folder for Weapon Sprites  
+        Each class has it's own folder and requires 2 files (.act/.spr) of your custom weapon per gender.  
+        While you can duplicate them and just rename it for a different class and gender, but the animations won't match the class' movement at all.  
+        The file name depends on your `WeaponNameTable` entry above.  
+
+weapontable.lub - Explanation:
+```
+* Weapon_IDs = Table for each weapon type  
+  These values are used for the `ClassNum` argument in your `itemInfo.lub` entry, as well as your ViewID in your item db.
+* WeaponNameTable = Table for the file name
+* Expansion_Weapon_IDs = Table to assign the weapon to a weapon type
+* WeaponHitWaveNameTable = Table which .wav file should be played for your custom weapon type
+* BowTypeList = Table for Bows
+```
 ## Garments (Robes)
 [Original by  Froost](https://rathena.org/board/topic/128738-guide-robewings-installation-guide-2021/#comment-398328)
 ***
-Step 1 - ItemInfo Entry  
-See the first guide above
-Step 2 - Files
-Next, you need the files for your Robe.
+Step 1 - Files  
 > Note: I will use `Angel_Wing` as example.
-
-> robe(Male) = data\sprite\·Îºê\Angel_Wing\³²\
-> robe (Female) = data\sprite\·Îºê\Angel_Wing\¿©\
-
-Note: The Client requires for each class and per gender 2 files (.spr/.act), but since that might take a while to do and rename, you can use a generator like this, [Garment Generator](https://rathena.org/board/files/file/3585-saders-garment-files-generator/), and generate the required files for all classes (*I haven’t tested it yet*)
+The Client requires for each class and per gender 2 files (.spr/.act), but since that might take a while to do and rename, you can use a generator like this, [Garment Generator](https://rathena.org/board/files/file/3585-saders-garment-files-generator/), and generate the required files for all classes (*I haven’t tested it yet*)
 
 But let’s test only with 1 class to test, I’ll use `Novice` (Male), the sprite name for that is: ÃÊº¸ÀÚ_³²
 * Sprites
-  * robe(male) = data\sprite\·Îºê\Angel_Wing\³²\
+  * robe (male) = data\sprite\·Îºê\Angel_Wing\³²\
   * robe (Female) = data\sprite\·Îºê\Angel_Wing\¿©\
 > Note: You can copy&paste the male sprites into the female folder and rename them like mentioned above.
 
-Step 3 - Lua Files  
+Step 2 - Lua Files  
 Afterwards we need to add some entries in the `spriterobename.lub` and `spriterobeid.lub`:
 
 * SpriteRobeID  
