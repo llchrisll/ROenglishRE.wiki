@@ -18,15 +18,15 @@ Of course you need respective files for your custom items to work.
 The basic setup contains 3 files, which is used for every other item as well.  
 But depending on the item type you want to add you require additional files to see the item correctly, which are descriped in the sections below.
 
-  * Drop/Drag Sprite
+  * Drop/Drag Sprite  
    `data/sprite/¾ÆÀÌÅÛ/`  
     Responsible to show a sprite if the item is being dropped or dragged, if you don't have one you mostly crash.
 
-  * Texture Files
-   `data\texture\À¯ÀúÀÎÅÍÆäÀÌ½º`
-    1. inventory `\item\`
+  * Texture Files  
+   `data\texture\À¯ÀúÀÎÅÍÆäÀÌ½º`  
+    * `\item\`  
        This file is reponsible to show an image of your item while it's equipped and in inventory.
-    2. item image`\collection\`
+    * `\collection\`  
        Shows an image when your open the item description.
 
 Step 2 - ItemInfo.lub  
@@ -66,7 +66,7 @@ Headgear Sprite Files consist of `<gender>_<name>.act` and `<gender>_<name>.spr`
  * Lua Files
    * `data\luafiles514\lua files\datainfo\accessoryid.lub`  
       View ID(Item DB)/ClassNum(itemInfo.lub)  
-   * `data\luafiles514\lua files\datainfo\accname.lub`
+   * `data\luafiles514\lua files\datainfo\accname.lub`  
       File Name Entry, only consisting of `_<name>`, meaning the client will automatically add the gender at the front.
 
 ### Costume Headgears
