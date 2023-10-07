@@ -5,7 +5,14 @@
 This project also supports pre-renewal by overwriting the content of the Renewal folder with the Pre-Renewal one.
 
 The priority of item translation goes like this:
-* kRO > jRO > cRO > twRO > iRO
+1. kRO
+2. jRO
+3. iRO
+4. bRO
+5. idRO
+6. GGHRO 
+7. twRO
+8. phRO and cRO if there is still something left
 
 Please visit the Wiki for instructions regarding the usage of this project and what you need to adjust to make it work.
 
