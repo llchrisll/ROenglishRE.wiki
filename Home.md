@@ -1,6 +1,4 @@
-
-![](https://cdn.discordapp.com/attachments/632982218276601896/806804542092083200/rotp_cover.png)
-![rotp_cover2](https://github.com/llchrisll/ROenglishRE/assets/5730576/54b51cdc-7b72-4603-9c3f-0d0f2353e999)
+![rotp_cover2](https://github.com/llchrisll/ROenglishRE/assets/5730576/731d946b-ee80-4c04-a3da-2d4c592b8b04)
 ### Welcome to the RO Renewal Translation Project!
 
 [ROenglishRE](https://rathena.org/board/topic/102689-ragnarok-english-translation-project/) is an unofficial english translation (Fan translation) project for Korea Ragnarok Online Renewal that focused on translating items, skills and textures, while it also includes items from other official servers like jRO.
