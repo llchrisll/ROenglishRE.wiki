@@ -1,5 +1,5 @@
-![rotp_cover2](https://github.com/llchrisll/ROenglishRE/assets/5730576/731d946b-ee80-4c04-a3da-2d4c592b8b04)
 ### Welcome to the RO Renewal Translation Project!
+![rotp_cover2](https://github.com/llchrisll/ROenglishRE/assets/5730576/bea606c2-67a6-4dc0-b005-b495825657b7)
 
 [ROenglishRE](https://rathena.org/board/topic/102689-ragnarok-english-translation-project/) is an unofficial english translation (Fan translation) project for Korea Ragnarok Online Renewal that focused on translating items, skills and textures, while it also includes items from other official servers like jRO.
 This project also supports pre-renewal by overwriting the content of the Renewal folder with the Pre-Renewal one.
