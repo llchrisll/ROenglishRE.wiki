@@ -17,8 +17,8 @@ The priority of item translation goes like this:
 Please visit the Wiki for instructions regarding the usage of this project and what you need to adjust to make it work.
 
 Note: This project should be considered as educational purposes only, any commercial or illegal use by people or group aren't author's responsibilities.
-
-## My Setup
+___
+_**My Setup**_  
 * Basic Clients: 2015-10-29aRagexe, 2018-06-20eRagexeRE, 2020-04-01bRagexe, 2020-09-02bRagexeRE, 2022-04-06 Ragexe
 * rAthena Emulator
 * Windows 10 Pro
