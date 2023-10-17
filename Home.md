@@ -23,8 +23,12 @@ Note: This project should be considered as educational purposes only, any commer
 * rAthena Emulator
 * Windows 10 Pro
 * kRO Official Client
-* jRO Official Client (item & sprite files)
-* iRO Official Client (item & sprite files)
-* twRO Official Client (item & sprite files)
-* phRO Official Client (item & sprite files)
-* bRO Official Client (item & sprite files)
+* Resource Files from: (official_data.grf)
+  * jRO
+  * iRO
+  * bRO
+  * idRO
+  * ghhRO
+  * twRO
+  * phRO
+  * cRO
