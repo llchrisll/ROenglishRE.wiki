@@ -14,8 +14,6 @@ The priority of item translation goes like this:
 7. twRO
 8. phRO and cRO if there is still something left
 
-Please visit the Wiki for instructions regarding the usage of this project and what you need to adjust to make it work.
-
 Note: This project should be considered as educational purposes only, any commercial or illegal use by people or group aren't author's responsibilities.
 ___
 _**My Setup**_  
